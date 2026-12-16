@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Super Bubu &amp; Dudu Bros</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud-bar">
+      <div class="brand">
+        <span class="badge-char" id="active-badge">BUBU</span>
+        <span class="title-text">Super Bubu &amp; Dudu Bros</span>
+      </div>
+      <div class="stats">
+        <span title="Score">⭐ <strong id="score-val">00000</strong></span>
+        <span title="Snacks / Coins">🍓 <strong id="coin-val">00</strong></span>
+        <span title="Lives">❤️ <strong id="lives-val">3</strong></span>
+        <span title="World">🗺️ <strong id="world-val">1-1</strong></span>
+      </div>
+      <div class="controls-bar">
+        <button id="btn-swap" class="btn" title="Switch character (C)">Switch: Dudu</button>
+        <button id="btn-sound" class="btn" title="Toggle sound (M)">🔊</button>
+        <button id="btn-restart" class="btn" title="Restart level (R)">↻</button>
+      </div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="800" height="450"></canvas>
+
+      <!-- Touch controls for mobile / tablet -->
+      <div class="touch-controls" id="touch-controls">
+        <div class="touch-left">
+          <button class="touch-btn" data-key="ArrowLeft" aria-label="Move Left">◀</button>
+          <button class="touch-btn" data-key="ArrowRight" aria-label="Move Right">▶</button>
+        </div>
+        <div class="touch-right">
+          <button class="touch-btn touch-dash" data-key="ShiftLeft" aria-label="Run">⚡</button>
+          <button class="touch-btn touch-jump" data-key="Space" aria-label="Jump">▲</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="help-bar">
+      <span>Move: <kbd>A</kbd>/<kbd>D</kbd> or <kbd>←</kbd>/<kbd>→</kbd></span>
+      <span>Jump: <kbd>Space</kbd>/<kbd>W</kbd>/<kbd>↑</kbd></span>
+      <span>Run: <kbd>Shift</kbd></span>
+      <span>Swap Bubu/Dudu: <kbd>C</kbd></span>
+      <span>Restart: <kbd>R</kbd></span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
